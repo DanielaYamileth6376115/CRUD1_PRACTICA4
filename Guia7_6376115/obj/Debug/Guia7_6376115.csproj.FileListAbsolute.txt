@@ -1,0 +1,11 @@
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\bin\Debug\Guia7_6376115.exe.config
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\bin\Debug\Guia7_6376115.exe
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\bin\Debug\Guia7_6376115.pdb
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\obj\Debug\Guia7_6376115.csproj.AssemblyReference.cache
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\obj\Debug\Guia7_6376115.Form1.resources
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\obj\Debug\Guia7_6376115.Form2.resources
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\obj\Debug\Guia7_6376115.Properties.Resources.resources
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\obj\Debug\Guia7_6376115.csproj.GenerateResource.cache
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\obj\Debug\Guia7_6376115.csproj.CoreCompileInputs.cache
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\obj\Debug\Guia7_6376115.exe
+C:\Users\rodri\Desktop\3° DS A\Prof.Arcides\MODULO I\PRACTICA 4\Guia7_6376115\Guia7_6376115\obj\Debug\Guia7_6376115.pdb
